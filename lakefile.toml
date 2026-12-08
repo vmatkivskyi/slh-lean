@@ -1,0 +1,13 @@
+name = "slhlean"
+defaultTargets = ["SlhLean"]
+
+[[lean_lib]]
+name = "SlhLean"
+
+[[lean_exe]]
+name = "slhverify"
+root = "Main"
+
+[[lean_exe]]
+name = "modelsigntest"
+root = "test.ModelSignTest"

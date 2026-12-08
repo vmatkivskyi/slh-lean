@@ -1,0 +1,8 @@
+pqc-slh-lean
+Executable SLH-DSA-SHA2-128s verifier in Lean 4 with completeness and WOTS+ antichain proofs.
+Copyright 2026 Valerii Matkivskyi
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository includes test vectors developed by the National Institute of Standards and
+Technology (NIST), distributed under NIST terms, not under Apache-2.0: see THIRD_PARTY_NIST.md.
